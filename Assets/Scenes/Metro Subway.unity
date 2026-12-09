@@ -155,6 +155,7 @@ Transform:
   - {fileID: 21011}
   - {fileID: 21013}
   - {fileID: 21015}
+  - {fileID: 896001}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &21002
@@ -1085,6 +1086,10 @@ PrefabInstance:
     - target: {fileID: 101, guid: 96b95a06ab3f4d4d8d474b92b65a1b87, type: 3}
       propertyPath: m_LocalRotation.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 204, guid: 96b95a06ab3f4d4d8d474b92b65a1b87, type: 3}
+      propertyPath: m_RequiresDepthTextureOption
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2576,13 +2581,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21078}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.42, z: 3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21080
 Light:
   m_ObjectHideFlags: 0
@@ -2592,12 +2597,12 @@ Light:
   m_GameObject: {fileID: 21078}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 18
+  m_Intensity: 10
   m_Range: 8
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 116
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 1
@@ -2714,12 +2719,12 @@ PrefabInstance:
       objectReference: {fileID: 53416009}
     - target: {fileID: 100, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Name
-      value: Platform linear ceiling strip
+      value: Train-side Platform Strip - Faulty
       objectReference: {fileID: 0}
     - target: {fileID: 123, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value:
-      objectReference: {fileID: 2100000, guid: 74a79a21f844421289d236789035b141, type: 2}
+      objectReference: {fileID: 2100000, guid: 5d22cdce1f5f4771ac81e858745decdf, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2756,13 +2761,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21083}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.42, z: 3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21085
 Light:
   m_ObjectHideFlags: 0
@@ -2770,14 +2775,14 @@ Light:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21083}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 16
   m_Range: 8.5
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 114
+  m_InnerSpotAngle: 77
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -4314,13 +4319,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21116}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.42, z: 9}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21118
 Light:
   m_ObjectHideFlags: 0
@@ -4330,12 +4335,12 @@ Light:
   m_GameObject: {fileID: 21116}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 18
+  m_Intensity: 10
   m_Range: 8
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 116
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 1
@@ -4452,7 +4457,7 @@ PrefabInstance:
       objectReference: {fileID: 1082518147}
     - target: {fileID: 100, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Name
-      value: Platform linear ceiling strip
+      value: Train-side Platform Strip - Lit
       objectReference: {fileID: 0}
     - target: {fileID: 123, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -4494,13 +4499,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21121}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.42, z: 9}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21123
 Light:
   m_ObjectHideFlags: 0
@@ -4510,12 +4515,12 @@ Light:
   m_GameObject: {fileID: 21121}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 20
   m_Range: 8.5
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 114
+  m_InnerSpotAngle: 77
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -6052,13 +6057,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21154}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.42, z: 15}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21156
 Light:
   m_ObjectHideFlags: 0
@@ -6068,12 +6073,12 @@ Light:
   m_GameObject: {fileID: 21154}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 18
+  m_Intensity: 10
   m_Range: 8
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 116
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 1
@@ -6190,12 +6195,12 @@ PrefabInstance:
       objectReference: {fileID: 1334281501}
     - target: {fileID: 100, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Name
-      value: Platform linear ceiling strip
+      value: Train-side Platform Strip - Faulty
       objectReference: {fileID: 0}
     - target: {fileID: 123, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value:
-      objectReference: {fileID: 2100000, guid: 74a79a21f844421289d236789035b141, type: 2}
+      objectReference: {fileID: 2100000, guid: 5d22cdce1f5f4771ac81e858745decdf, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6232,13 +6237,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21159}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.42, z: 15}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21161
 Light:
   m_ObjectHideFlags: 0
@@ -6246,14 +6251,14 @@ Light:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21159}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 16
   m_Range: 8.5
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 114
+  m_InnerSpotAngle: 77
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -7790,13 +7795,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21192}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.42, z: 21}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21194
 Light:
   m_ObjectHideFlags: 0
@@ -7806,12 +7811,12 @@ Light:
   m_GameObject: {fileID: 21192}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 18
+  m_Intensity: 10
   m_Range: 8
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 116
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 1
@@ -7928,7 +7933,7 @@ PrefabInstance:
       objectReference: {fileID: 246705298}
     - target: {fileID: 100, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Name
-      value: Platform linear ceiling strip
+      value: Train-side Platform Strip - Lit
       objectReference: {fileID: 0}
     - target: {fileID: 123, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -7970,13 +7975,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21197}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.42, z: 21}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21199
 Light:
   m_ObjectHideFlags: 0
@@ -7986,12 +7991,12 @@ Light:
   m_GameObject: {fileID: 21197}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 20
   m_Range: 8.5
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 114
+  m_InnerSpotAngle: 77
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -9528,13 +9533,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21230}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.42, z: 27}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21232
 Light:
   m_ObjectHideFlags: 0
@@ -9544,12 +9549,12 @@ Light:
   m_GameObject: {fileID: 21230}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 18
+  m_Intensity: 10
   m_Range: 8
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 116
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 1
@@ -9666,12 +9671,12 @@ PrefabInstance:
       objectReference: {fileID: 742678511}
     - target: {fileID: 100, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Name
-      value: Platform linear ceiling strip
+      value: Train-side Platform Strip - Faulty
       objectReference: {fileID: 0}
     - target: {fileID: 123, guid: 0c15e000f6da403497fcbbe85ccf5001, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value:
-      objectReference: {fileID: 2100000, guid: 74a79a21f844421289d236789035b141, type: 2}
+      objectReference: {fileID: 2100000, guid: 5d22cdce1f5f4771ac81e858745decdf, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9708,13 +9713,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21235}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.42, z: 27}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &21237
 Light:
   m_ObjectHideFlags: 0
@@ -9722,14 +9727,14 @@ Light:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 21235}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.84, g: 0.91, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 16
   m_Range: 8.5
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 114
+  m_InnerSpotAngle: 77
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -22482,9 +22487,9 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 28
+  m_Intensity: 21
   m_Range: 8
-  m_SpotAngle: 100
+  m_SpotAngle: 103
   m_InnerSpotAngle: 68
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
@@ -22580,9 +22585,9 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 28
+  m_Intensity: 21
   m_Range: 8
-  m_SpotAngle: 100
+  m_SpotAngle: 103
   m_InnerSpotAngle: 68
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
@@ -22678,7 +22683,7 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 28
+  m_Intensity: 21
   m_Range: 8
   m_SpotAngle: 100
   m_InnerSpotAngle: 68
@@ -22776,9 +22781,9 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 28
+  m_Intensity: 21
   m_Range: 8
-  m_SpotAngle: 100
+  m_SpotAngle: 103
   m_InnerSpotAngle: 68
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
@@ -22874,9 +22879,9 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 28
+  m_Intensity: 21
   m_Range: 8
-  m_SpotAngle: 100
+  m_SpotAngle: 103
   m_InnerSpotAngle: 68
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
@@ -22972,9 +22977,9 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 28
+  m_Intensity: 21
   m_Range: 8
-  m_SpotAngle: 100
+  m_SpotAngle: 103
   m_InnerSpotAngle: 68
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
@@ -23070,9 +23075,9 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 28
+  m_Intensity: 21
   m_Range: 8
-  m_SpotAngle: 100
+  m_SpotAngle: 103
   m_InnerSpotAngle: 68
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
@@ -23168,9 +23173,9 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 28
+  m_Intensity: 21
   m_Range: 8
-  m_SpotAngle: 100
+  m_SpotAngle: 103
   m_InnerSpotAngle: 68
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
@@ -230709,13 +230714,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892102}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.26, z: 4.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &892104
 Light:
   m_ObjectHideFlags: 0
@@ -230725,12 +230730,12 @@ Light:
   m_GameObject: {fileID: 892102}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 7
+  m_Intensity: 11
   m_Range: 7
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 120
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -230836,13 +230841,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892108}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.26, z: 4.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &892110
 Light:
   m_ObjectHideFlags: 0
@@ -230852,12 +230857,12 @@ Light:
   m_GameObject: {fileID: 892108}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 7
+  m_Intensity: 8
   m_Range: 7
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 120
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -230963,13 +230968,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892114}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.26, z: 10.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &892116
 Light:
   m_ObjectHideFlags: 0
@@ -230979,12 +230984,12 @@ Light:
   m_GameObject: {fileID: 892114}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 7
+  m_Intensity: 11
   m_Range: 7
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 120
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -231090,13 +231095,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892120}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.26, z: 10.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &892122
 Light:
   m_ObjectHideFlags: 0
@@ -231106,12 +231111,12 @@ Light:
   m_GameObject: {fileID: 892120}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 7
+  m_Intensity: 8
   m_Range: 7
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 120
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -231217,13 +231222,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892126}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.26, z: 16.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &892128
 Light:
   m_ObjectHideFlags: 0
@@ -231233,12 +231238,12 @@ Light:
   m_GameObject: {fileID: 892126}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 7
+  m_Intensity: 11
   m_Range: 7
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 120
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -231344,13 +231349,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892132}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.26, z: 16.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &892134
 Light:
   m_ObjectHideFlags: 0
@@ -231360,12 +231365,12 @@ Light:
   m_GameObject: {fileID: 892132}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 7
+  m_Intensity: 8
   m_Range: 7
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 120
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -231471,13 +231476,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892138}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: -2.6, y: 3.26, z: 22.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &892140
 Light:
   m_ObjectHideFlags: 0
@@ -231487,12 +231492,12 @@ Light:
   m_GameObject: {fileID: 892138}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 7
+  m_Intensity: 11
   m_Range: 7
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 120
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -231598,13 +231603,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 892144}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 2.6, y: 3.26, z: 22.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 21015}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!108 &892146
 Light:
   m_ObjectHideFlags: 0
@@ -231614,12 +231619,12 @@ Light:
   m_GameObject: {fileID: 892144}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 7
+  m_Intensity: 8
   m_Range: 7
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
+  m_SpotAngle: 120
+  m_InnerSpotAngle: 78
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -231741,12 +231746,12 @@ Light:
   m_GameObject: {fileID: 893002}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 17
   m_Range: 6.5
-  m_SpotAngle: 100
-  m_InnerSpotAngle: 68
+  m_SpotAngle: 113
+  m_InnerSpotAngle: 72
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -231920,12 +231925,12 @@ Light:
   m_GameObject: {fileID: 893008}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 17
   m_Range: 6.5
-  m_SpotAngle: 100
-  m_InnerSpotAngle: 68
+  m_SpotAngle: 113
+  m_InnerSpotAngle: 72
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -232047,12 +232052,12 @@ Light:
   m_GameObject: {fileID: 893014}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 17
   m_Range: 6.5
-  m_SpotAngle: 100
-  m_InnerSpotAngle: 68
+  m_SpotAngle: 113
+  m_InnerSpotAngle: 72
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -232174,12 +232179,12 @@ Light:
   m_GameObject: {fileID: 893020}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 17
   m_Range: 6.5
-  m_SpotAngle: 100
-  m_InnerSpotAngle: 68
+  m_SpotAngle: 113
+  m_InnerSpotAngle: 72
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -232353,12 +232358,12 @@ Light:
   m_GameObject: {fileID: 893026}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 17
   m_Range: 6.5
-  m_SpotAngle: 100
-  m_InnerSpotAngle: 68
+  m_SpotAngle: 113
+  m_InnerSpotAngle: 72
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -232480,12 +232485,12 @@ Light:
   m_GameObject: {fileID: 893032}
   m_Enabled: 1
   serializedVersion: 13
-  m_Type: 2
+  m_Type: 0
   m_Color: {r: 0.94, g: 0.97, b: 1, a: 1}
-  m_Intensity: 12
+  m_Intensity: 17
   m_Range: 6.5
-  m_SpotAngle: 100
-  m_InnerSpotAngle: 68
+  m_SpotAngle: 113
+  m_InnerSpotAngle: 72
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
@@ -232565,3 +232570,953 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &896000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 896001}
+  m_Layer: 0
+  m_Name: Environmental Particles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &896001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 896000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 896003}
+  - {fileID: 896005}
+  - {fileID: 896007}
+  - {fileID: 896009}
+  - {fileID: 896011}
+  - {fileID: 896013}
+  - {fileID: 896101}
+  - {fileID: 896103}
+  - {fileID: 896201}
+  - {fileID: 896203}
+  - {fileID: 896205}
+  - {fileID: 896207}
+  - {fileID: 896209}
+  - {fileID: 896211}
+  - {fileID: 896213}
+  - {fileID: 896221}
+  - {fileID: 896223}
+  - {fileID: 896225}
+  - {fileID: 896227}
+  - {fileID: 896229}
+  - {fileID: 896231}
+  - {fileID: 896233}
+  - {fileID: 896235}
+  m_Father: {fileID: 21001}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &896002
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: 12cbd937abae404588de6680955de937, type: 3}
+      propertyPath: m_Name
+      value: Ventilation Steam - West Grille 01
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 12cbd937abae404588de6680955de937, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 12cbd937abae404588de6680955de937, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 12cbd937abae404588de6680955de937, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 12cbd937abae404588de6680955de937, type: 3}
+--- !u!4 &896003 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: 12cbd937abae404588de6680955de937, type: 3}
+  m_PrefabInstance: {fileID: 896002}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &896004
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: 12cbd937abae404588de6680955de937, type: 3}
+      propertyPath: m_Name
+      value: Ventilation Steam - West Grille 03
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 12cbd937abae404588de6680955de937, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 12cbd937abae404588de6680955de937, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 12cbd937abae404588de6680955de937, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 12cbd937abae404588de6680955de937, type: 3}
+--- !u!4 &896005 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: 12cbd937abae404588de6680955de937, type: 3}
+  m_PrefabInstance: {fileID: 896004}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &896006
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_Name
+      value: Ambient Dust - West Platform Light
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+--- !u!4 &896007 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+  m_PrefabInstance: {fileID: 896006}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &896008
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_Name
+      value: Ambient Dust - East Platform Light
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 21
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+--- !u!4 &896009 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+  m_PrefabInstance: {fileID: 896008}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &896010
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_Name
+      value: Ambient Dust - Stairwell Light
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+--- !u!4 &896011 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: 99594df478324492bdc5a0f687fcd274, type: 3}
+  m_PrefabInstance: {fileID: 896010}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896012
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_Name
+      value: Ceiling Light Sparks - Train-side Platform Bay 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.15
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+--- !u!4 &896013 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+  m_PrefabInstance: {fileID: 896012}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896100
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_Name
+      value: Ceiling Light Sparks - Train-side Platform Bay 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 16.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: startDelay.scalar
+      value: 2.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: startDelay.minScalar
+      value: 2.3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+--- !u!4 &896101 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+  m_PrefabInstance: {fileID: 896100}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896102
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_Name
+      value: Ceiling Light Sparks - Train-side Platform Bay 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 28.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: startDelay.scalar
+      value: 4.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+      propertyPath: startDelay.minScalar
+      value: 4.6
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+--- !u!4 &896103 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: 57d14469d66b43eb9a169e4370bc012f, type: 3}
+  m_PrefabInstance: {fileID: 896102}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896200
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - Platform Bay 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896201 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896200}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896202
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - Platform Bay 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896203 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896202}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896204
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - Platform Bay 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 15
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896205 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896204}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896206
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - Platform Bay 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 21
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896207 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896206}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896208
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - Platform Bay 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 27
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896209 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896208}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896210
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - West Tunnel Mouth
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 29.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896211 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896210}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896212
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - East Tunnel Mouth
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 29.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896213 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896212}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896220
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - West Track Bay 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896221 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896220}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896222
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - West Track Bay 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896223 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896222}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896224
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - West Track Bay 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896225 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896224}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896226
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - West Track Bay 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 21
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896227 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896226}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896228
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - East Track Bay 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896229 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896228}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896230
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - East Track Bay 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896231 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896230}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896232
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - East Track Bay 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896233 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896232}
+  m_PrefabAsset: {fileID: 0}
+
+--- !u!1001 &896234
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 896001}
+    m_Modifications:
+    - target: {fileID: 100, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_Name
+      value: Floor Mist - East Track Bay 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 21
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: EmissionModule.rateOverTime.scalar
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 102, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+      propertyPath: ShapeModule.m_Scale.x
+      value: 2.8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+--- !u!4 &896235 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 101, guid: dad0dd4b99654d4e83870cd45059aee9, type: 3}
+  m_PrefabInstance: {fileID: 896234}
+  m_PrefabAsset: {fileID: 0}

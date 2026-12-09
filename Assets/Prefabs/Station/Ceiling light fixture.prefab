@@ -181,7 +181,7 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 221b6ff314734e9dbb5246ac9aa0f330, type: 2}
+  - {fileID: 2100000, guid: 74a79a21f844421289d236789035b141, type: 2}
 --- !u!114 &125
 MonoBehaviour:
   m_GameObject: {fileID: 120}
