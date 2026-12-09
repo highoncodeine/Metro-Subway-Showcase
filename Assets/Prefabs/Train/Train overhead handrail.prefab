@@ -33,6 +33,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Longitudinal rail
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -54,6 +55,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &115
@@ -157,6 +160,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Ceiling bracket
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -178,6 +182,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &125
@@ -281,6 +287,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Ceiling bracket
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -302,6 +309,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &135
@@ -405,6 +414,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Hanging grip
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -426,6 +436,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &145
@@ -529,6 +541,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Hanging grip
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -550,6 +563,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &155
@@ -653,6 +668,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Hanging grip
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -674,6 +690,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &165

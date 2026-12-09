@@ -35,6 +35,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Seat backing
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -56,6 +57,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &114
@@ -166,6 +169,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Seat cushion 1
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -187,8 +191,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
+  - {fileID: 2100000, guid: ea6ccef03cec45c2b2a148a11bc09ba0, type: 2}
 --- !u!65 &124
 BoxCollider:
   m_GameObject: {fileID: 120}
@@ -297,6 +303,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Seat cushion 2
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -318,8 +325,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
+  - {fileID: 2100000, guid: ea6ccef03cec45c2b2a148a11bc09ba0, type: 2}
 --- !u!65 &134
 BoxCollider:
   m_GameObject: {fileID: 130}
@@ -428,6 +437,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Seat cushion 3
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -449,8 +459,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
+  - {fileID: 2100000, guid: ea6ccef03cec45c2b2a148a11bc09ba0, type: 2}
 --- !u!65 &144
 BoxCollider:
   m_GameObject: {fileID: 140}
@@ -559,6 +571,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Back cushion 1
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -580,8 +593,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
+  - {fileID: 2100000, guid: ea6ccef03cec45c2b2a148a11bc09ba0, type: 2}
 --- !u!65 &154
 BoxCollider:
   m_GameObject: {fileID: 150}
@@ -690,6 +705,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Back cushion 2
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -711,8 +727,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
+  - {fileID: 2100000, guid: ea6ccef03cec45c2b2a148a11bc09ba0, type: 2}
 --- !u!65 &164
 BoxCollider:
   m_GameObject: {fileID: 160}
@@ -821,6 +839,7 @@ GameObject:
   - component: {fileID: 175}
   m_Name: Back cushion 3
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &171
 Transform:
@@ -842,8 +861,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
+  - {fileID: 2100000, guid: ea6ccef03cec45c2b2a148a11bc09ba0, type: 2}
 --- !u!65 &174
 BoxCollider:
   m_GameObject: {fileID: 170}

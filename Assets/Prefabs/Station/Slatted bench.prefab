@@ -43,6 +43,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Front leg
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -64,6 +65,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &114
@@ -174,6 +177,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Rear upright
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -195,6 +199,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &124
@@ -304,6 +310,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Seat cross brace
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -325,6 +332,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &135
@@ -429,6 +438,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Front leg
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -450,6 +460,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &144
@@ -560,6 +572,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Rear upright
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -581,6 +594,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &154
@@ -690,6 +705,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Seat cross brace
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -711,6 +727,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &165
@@ -815,6 +833,7 @@ GameObject:
   - component: {fileID: 175}
   m_Name: Seat slat 1
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &171
 Transform:
@@ -836,6 +855,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &174
@@ -946,6 +967,7 @@ GameObject:
   - component: {fileID: 185}
   m_Name: Seat slat 2
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &181
 Transform:
@@ -967,6 +989,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &184
@@ -1077,6 +1101,7 @@ GameObject:
   - component: {fileID: 195}
   m_Name: Seat slat 3
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &191
 Transform:
@@ -1098,6 +1123,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &194
@@ -1208,6 +1235,7 @@ GameObject:
   - component: {fileID: 205}
   m_Name: Seat slat 4
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &201
 Transform:
@@ -1229,6 +1257,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &204
@@ -1339,6 +1369,7 @@ GameObject:
   - component: {fileID: 215}
   m_Name: Seat slat 5
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &211
 Transform:
@@ -1360,6 +1391,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &214
@@ -1470,6 +1503,7 @@ GameObject:
   - component: {fileID: 225}
   m_Name: Backrest slat 1
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &221
 Transform:
@@ -1491,6 +1525,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &224
@@ -1601,6 +1637,7 @@ GameObject:
   - component: {fileID: 235}
   m_Name: Backrest slat 2
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &231
 Transform:
@@ -1622,6 +1659,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &234
@@ -1732,6 +1771,7 @@ GameObject:
   - component: {fileID: 245}
   m_Name: Backrest slat 3
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &241
 Transform:
@@ -1753,6 +1793,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &244
@@ -1863,6 +1905,7 @@ GameObject:
   - component: {fileID: 255}
   m_Name: Backrest slat 4
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &251
 Transform:
@@ -1884,6 +1927,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 043fc8f8fd014dd984a818a190599c01, type: 2}
 --- !u!65 &254

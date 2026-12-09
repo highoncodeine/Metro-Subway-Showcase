@@ -37,6 +37,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Coupling drawbar
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -58,6 +59,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!65 &114
@@ -168,6 +171,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Gangway bellows
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -189,6 +193,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &124
@@ -299,6 +305,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Gangway bellows
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -320,6 +327,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &134
@@ -430,6 +439,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Gangway bellows
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -451,6 +461,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &144
@@ -561,6 +573,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Gangway bellows
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -582,6 +595,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &154
@@ -692,6 +707,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Gangway bellows
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -713,6 +729,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &164

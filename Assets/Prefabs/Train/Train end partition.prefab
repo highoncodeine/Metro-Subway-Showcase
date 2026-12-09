@@ -33,6 +33,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Partition left
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -54,6 +55,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a439853a6e9244afb5bfbb82780c7790, type: 2}
 --- !u!65 &114
@@ -164,6 +167,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Partition right
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -185,6 +189,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a439853a6e9244afb5bfbb82780c7790, type: 2}
 --- !u!65 &124
@@ -295,6 +301,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Partition header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -316,6 +323,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a439853a6e9244afb5bfbb82780c7790, type: 2}
 --- !u!65 &134
@@ -426,6 +435,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Sealed gangway door
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -447,6 +457,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &144
@@ -556,6 +568,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Gangway inset
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -577,8 +590,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!114 &155
 MonoBehaviour:
   m_GameObject: {fileID: 150}

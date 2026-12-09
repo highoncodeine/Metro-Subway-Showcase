@@ -30,6 +30,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Platform deck
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -51,8 +52,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: a510aff4c5935cf6acb1272c3052a08e, type: 2}
+  - {fileID: 2100000, guid: 01fc6776c5294a108492c761433a8b74, type: 2}
 --- !u!65 &114
 BoxCollider:
   m_GameObject: {fileID: 110}
@@ -161,6 +164,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Track fascia
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -182,6 +186,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &124

@@ -44,6 +44,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Dark clock case
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -65,6 +66,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &115
@@ -1450,6 +1453,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: White dial
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -1471,6 +1475,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 35135824bc7540678228182d08759d80, type: 2}
 --- !u!114 &125
@@ -2856,6 +2862,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -2877,6 +2884,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &135
@@ -2980,6 +2989,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -3001,6 +3011,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &145
@@ -3104,6 +3116,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -3125,6 +3138,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &155
@@ -3228,6 +3243,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -3249,6 +3265,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &165
@@ -3352,6 +3370,7 @@ GameObject:
   - component: {fileID: 175}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &171
 Transform:
@@ -3373,6 +3392,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &175
@@ -3476,6 +3497,7 @@ GameObject:
   - component: {fileID: 185}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &181
 Transform:
@@ -3497,6 +3519,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &185
@@ -3600,6 +3624,7 @@ GameObject:
   - component: {fileID: 195}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &191
 Transform:
@@ -3621,6 +3646,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &195
@@ -3724,6 +3751,7 @@ GameObject:
   - component: {fileID: 205}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &201
 Transform:
@@ -3745,6 +3773,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &205
@@ -3848,6 +3878,7 @@ GameObject:
   - component: {fileID: 215}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &211
 Transform:
@@ -3869,6 +3900,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &215
@@ -3972,6 +4005,7 @@ GameObject:
   - component: {fileID: 225}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &221
 Transform:
@@ -3993,6 +4027,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &225
@@ -4096,6 +4132,7 @@ GameObject:
   - component: {fileID: 235}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &231
 Transform:
@@ -4117,6 +4154,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &235
@@ -4220,6 +4259,7 @@ GameObject:
   - component: {fileID: 245}
   m_Name: Hour marker
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &241
 Transform:
@@ -4241,6 +4281,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &245
@@ -4344,6 +4386,7 @@ GameObject:
   - component: {fileID: 255}
   m_Name: Hour hand
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &251
 Transform:
@@ -4365,6 +4408,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &255
@@ -4468,6 +4513,7 @@ GameObject:
   - component: {fileID: 265}
   m_Name: Minute hand
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &261
 Transform:
@@ -4489,6 +4535,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &265
@@ -4592,6 +4640,7 @@ GameObject:
   - component: {fileID: 275}
   m_Name: Center pin
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &271
 Transform:
@@ -4613,6 +4662,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &275

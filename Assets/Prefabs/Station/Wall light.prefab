@@ -31,6 +31,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Wall mounting plate
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -52,6 +53,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &115
@@ -155,6 +158,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Fixture housing
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -176,6 +180,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &125
@@ -279,6 +285,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Front diffuser
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -300,6 +307,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 221b6ff314734e9dbb5246ac9aa0f330, type: 2}
 --- !u!114 &135
@@ -403,6 +412,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Lower diffuser
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -424,6 +434,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 221b6ff314734e9dbb5246ac9aa0f330, type: 2}
 --- !u!114 &145

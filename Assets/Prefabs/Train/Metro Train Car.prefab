@@ -128,6 +128,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Car floor
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -149,6 +150,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 36a23f364ed24b14a35c4e43d9f7d758, type: 2}
 --- !u!65 &114
@@ -258,6 +261,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Chassis
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -279,6 +283,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &125
@@ -383,6 +389,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Exterior roof
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -404,6 +411,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &134
@@ -514,6 +523,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Interior ceiling
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -535,6 +545,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a439853a6e9244afb5bfbb82780c7790, type: 2}
 --- !u!65 &144
@@ -644,6 +656,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Rail wheel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -665,6 +678,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &155
@@ -1370,6 +1385,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Rail wheel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -1391,6 +1407,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &165
@@ -2096,6 +2114,7 @@ GameObject:
   - component: {fileID: 175}
   m_Name: Rail wheel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &171
 Transform:
@@ -2117,6 +2136,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &175
@@ -2822,6 +2843,7 @@ GameObject:
   - component: {fileID: 185}
   m_Name: Rail wheel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &181
 Transform:
@@ -2843,6 +2865,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &185
@@ -3548,6 +3572,7 @@ GameObject:
   - component: {fileID: 195}
   m_Name: Rail wheel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &191
 Transform:
@@ -3569,6 +3594,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &195
@@ -4274,6 +4301,7 @@ GameObject:
   - component: {fileID: 205}
   m_Name: Rail wheel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &201
 Transform:
@@ -4295,6 +4323,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &205
@@ -5000,6 +5030,7 @@ GameObject:
   - component: {fileID: 215}
   m_Name: Rail wheel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &211
 Transform:
@@ -5021,6 +5052,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &215
@@ -5726,6 +5759,7 @@ GameObject:
   - component: {fileID: 225}
   m_Name: Rail wheel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &221
 Transform:
@@ -5747,6 +5781,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &225
@@ -6452,6 +6488,7 @@ GameObject:
   - component: {fileID: 235}
   m_Name: Bogie frame
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &231
 Transform:
@@ -6473,6 +6510,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &235
@@ -6576,6 +6615,7 @@ GameObject:
   - component: {fileID: 245}
   m_Name: Bogie frame
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &241
 Transform:
@@ -6597,6 +6637,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &245
@@ -6701,6 +6743,7 @@ GameObject:
   - component: {fileID: 255}
   m_Name: Lower side panel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &251
 Transform:
@@ -6722,6 +6765,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &254
@@ -6831,6 +6876,7 @@ GameObject:
   - component: {fileID: 265}
   m_Name: Blue waist stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &261
 Transform:
@@ -6852,6 +6898,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &265
@@ -6956,6 +7004,7 @@ GameObject:
   - component: {fileID: 275}
   m_Name: Window header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &271
 Transform:
@@ -6977,6 +7026,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &274
@@ -7087,6 +7138,7 @@ GameObject:
   - component: {fileID: 285}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &281
 Transform:
@@ -7108,6 +7160,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &284
@@ -7218,6 +7272,7 @@ GameObject:
   - component: {fileID: 295}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &291
 Transform:
@@ -7239,6 +7294,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &294
@@ -7349,6 +7406,7 @@ GameObject:
   - component: {fileID: 305}
   m_Name: Window safety collider
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &301
 Transform:
@@ -7366,12 +7424,14 @@ MeshFilter:
 --- !u!23 &303
 MeshRenderer:
   m_GameObject: {fileID: 300}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!65 &304
 BoxCollider:
   m_GameObject: {fileID: 300}
@@ -7480,6 +7540,7 @@ GameObject:
   - component: {fileID: 315}
   m_Name: Lower side panel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &311
 Transform:
@@ -7501,6 +7562,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &314
@@ -7610,6 +7673,7 @@ GameObject:
   - component: {fileID: 325}
   m_Name: Blue waist stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &321
 Transform:
@@ -7631,6 +7695,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &325
@@ -7735,6 +7801,7 @@ GameObject:
   - component: {fileID: 335}
   m_Name: Window header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &331
 Transform:
@@ -7756,6 +7823,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &334
@@ -7866,6 +7935,7 @@ GameObject:
   - component: {fileID: 345}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &341
 Transform:
@@ -7887,6 +7957,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &344
@@ -7997,6 +8069,7 @@ GameObject:
   - component: {fileID: 355}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &351
 Transform:
@@ -8018,6 +8091,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &354
@@ -8128,6 +8203,7 @@ GameObject:
   - component: {fileID: 365}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &361
 Transform:
@@ -8149,6 +8225,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &364
@@ -8259,6 +8337,7 @@ GameObject:
   - component: {fileID: 375}
   m_Name: Window safety collider
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &371
 Transform:
@@ -8276,12 +8355,14 @@ MeshFilter:
 --- !u!23 &373
 MeshRenderer:
   m_GameObject: {fileID: 370}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!65 &374
 BoxCollider:
   m_GameObject: {fileID: 370}
@@ -8390,6 +8471,7 @@ GameObject:
   - component: {fileID: 385}
   m_Name: Lower side panel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &381
 Transform:
@@ -8411,6 +8493,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &384
@@ -8520,6 +8604,7 @@ GameObject:
   - component: {fileID: 395}
   m_Name: Blue waist stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &391
 Transform:
@@ -8541,6 +8626,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &395
@@ -8645,6 +8732,7 @@ GameObject:
   - component: {fileID: 405}
   m_Name: Window header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &401
 Transform:
@@ -8666,6 +8754,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &404
@@ -8776,6 +8866,7 @@ GameObject:
   - component: {fileID: 415}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &411
 Transform:
@@ -8797,6 +8888,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &414
@@ -8907,6 +9000,7 @@ GameObject:
   - component: {fileID: 425}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &421
 Transform:
@@ -8928,6 +9022,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &424
@@ -9038,6 +9134,7 @@ GameObject:
   - component: {fileID: 435}
   m_Name: Window safety collider
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &431
 Transform:
@@ -9055,12 +9152,14 @@ MeshFilter:
 --- !u!23 &433
 MeshRenderer:
   m_GameObject: {fileID: 430}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!65 &434
 BoxCollider:
   m_GameObject: {fileID: 430}
@@ -9169,6 +9268,7 @@ GameObject:
   - component: {fileID: 445}
   m_Name: Door header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &441
 Transform:
@@ -9190,6 +9290,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &444
@@ -9300,6 +9402,7 @@ GameObject:
   - component: {fileID: 455}
   m_Name: Boarding threshold
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &451
 Transform:
@@ -9321,6 +9424,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: c9db6917fa70417db9e4a7e0efd17d3b, type: 2}
 --- !u!65 &454
@@ -9430,6 +9535,7 @@ GameObject:
   - component: {fileID: 465}
   m_Name: Open door leaf forward
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &461
 Transform:
@@ -9451,6 +9557,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &465
@@ -9554,6 +9662,7 @@ GameObject:
   - component: {fileID: 475}
   m_Name: Open door leaf rear
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &471
 Transform:
@@ -9575,6 +9684,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &475
@@ -9679,6 +9790,7 @@ GameObject:
   - component: {fileID: 485}
   m_Name: Door header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &481
 Transform:
@@ -9700,6 +9812,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &484
@@ -9810,6 +9924,7 @@ GameObject:
   - component: {fileID: 495}
   m_Name: Boarding threshold
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &491
 Transform:
@@ -9831,6 +9946,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: c9db6917fa70417db9e4a7e0efd17d3b, type: 2}
 --- !u!65 &494
@@ -9940,6 +10057,7 @@ GameObject:
   - component: {fileID: 505}
   m_Name: Open door leaf forward
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &501
 Transform:
@@ -9961,6 +10079,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &505
@@ -10064,6 +10184,7 @@ GameObject:
   - component: {fileID: 515}
   m_Name: Open door leaf rear
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &511
 Transform:
@@ -10085,6 +10206,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &515
@@ -10189,6 +10312,7 @@ GameObject:
   - component: {fileID: 525}
   m_Name: Lower side panel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &521
 Transform:
@@ -10210,6 +10334,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &524
@@ -10319,6 +10445,7 @@ GameObject:
   - component: {fileID: 535}
   m_Name: Blue waist stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &531
 Transform:
@@ -10340,6 +10467,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &535
@@ -10444,6 +10573,7 @@ GameObject:
   - component: {fileID: 545}
   m_Name: Window header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &541
 Transform:
@@ -10465,6 +10595,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &544
@@ -10575,6 +10707,7 @@ GameObject:
   - component: {fileID: 555}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &551
 Transform:
@@ -10596,6 +10729,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &554
@@ -10706,6 +10841,7 @@ GameObject:
   - component: {fileID: 565}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &561
 Transform:
@@ -10727,6 +10863,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &564
@@ -10837,6 +10975,7 @@ GameObject:
   - component: {fileID: 575}
   m_Name: Window safety collider
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &571
 Transform:
@@ -10854,12 +10993,14 @@ MeshFilter:
 --- !u!23 &573
 MeshRenderer:
   m_GameObject: {fileID: 570}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!65 &574
 BoxCollider:
   m_GameObject: {fileID: 570}
@@ -10968,6 +11109,7 @@ GameObject:
   - component: {fileID: 585}
   m_Name: Lower side panel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &581
 Transform:
@@ -10989,6 +11131,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &584
@@ -11098,6 +11242,7 @@ GameObject:
   - component: {fileID: 595}
   m_Name: Blue waist stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &591
 Transform:
@@ -11119,6 +11264,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &595
@@ -11223,6 +11370,7 @@ GameObject:
   - component: {fileID: 605}
   m_Name: Window header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &601
 Transform:
@@ -11244,6 +11392,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &604
@@ -11354,6 +11504,7 @@ GameObject:
   - component: {fileID: 615}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &611
 Transform:
@@ -11375,6 +11526,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &614
@@ -11485,6 +11638,7 @@ GameObject:
   - component: {fileID: 625}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &621
 Transform:
@@ -11506,6 +11660,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &624
@@ -11616,6 +11772,7 @@ GameObject:
   - component: {fileID: 635}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &631
 Transform:
@@ -11637,6 +11794,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &634
@@ -11747,6 +11906,7 @@ GameObject:
   - component: {fileID: 645}
   m_Name: Window safety collider
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &641
 Transform:
@@ -11764,12 +11924,14 @@ MeshFilter:
 --- !u!23 &643
 MeshRenderer:
   m_GameObject: {fileID: 640}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!65 &644
 BoxCollider:
   m_GameObject: {fileID: 640}
@@ -11878,6 +12040,7 @@ GameObject:
   - component: {fileID: 655}
   m_Name: Lower side panel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &651
 Transform:
@@ -11899,6 +12062,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &654
@@ -12008,6 +12173,7 @@ GameObject:
   - component: {fileID: 665}
   m_Name: Blue waist stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &661
 Transform:
@@ -12029,6 +12195,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &665
@@ -12133,6 +12301,7 @@ GameObject:
   - component: {fileID: 675}
   m_Name: Window header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &671
 Transform:
@@ -12154,6 +12323,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &674
@@ -12264,6 +12435,7 @@ GameObject:
   - component: {fileID: 685}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &681
 Transform:
@@ -12285,6 +12457,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &684
@@ -12395,6 +12569,7 @@ GameObject:
   - component: {fileID: 695}
   m_Name: Window mullion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &691
 Transform:
@@ -12416,6 +12591,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &694
@@ -12526,6 +12703,7 @@ GameObject:
   - component: {fileID: 705}
   m_Name: Window safety collider
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &701
 Transform:
@@ -12543,12 +12721,14 @@ MeshFilter:
 --- !u!23 &703
 MeshRenderer:
   m_GameObject: {fileID: 700}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!65 &704
 BoxCollider:
   m_GameObject: {fileID: 700}
@@ -12657,6 +12837,7 @@ GameObject:
   - component: {fileID: 715}
   m_Name: Door header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &711
 Transform:
@@ -12678,6 +12859,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &714
@@ -12788,6 +12971,7 @@ GameObject:
   - component: {fileID: 725}
   m_Name: Closed sliding door
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &721
 Transform:
@@ -12809,6 +12993,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a439853a6e9244afb5bfbb82780c7790, type: 2}
 --- !u!65 &724
@@ -12918,6 +13104,7 @@ GameObject:
   - component: {fileID: 735}
   m_Name: Door window insert
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &731
 Transform:
@@ -12939,8 +13126,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!114 &735
 MonoBehaviour:
   m_GameObject: {fileID: 730}
@@ -13043,6 +13232,7 @@ GameObject:
   - component: {fileID: 745}
   m_Name: Closed sliding door
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &741
 Transform:
@@ -13064,6 +13254,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a439853a6e9244afb5bfbb82780c7790, type: 2}
 --- !u!65 &744
@@ -13173,6 +13365,7 @@ GameObject:
   - component: {fileID: 755}
   m_Name: Door window insert
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &751
 Transform:
@@ -13194,8 +13387,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!114 &755
 MonoBehaviour:
   m_GameObject: {fileID: 750}
@@ -13298,6 +13493,7 @@ GameObject:
   - component: {fileID: 765}
   m_Name: Door header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &761
 Transform:
@@ -13319,6 +13515,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &764
@@ -13429,6 +13627,7 @@ GameObject:
   - component: {fileID: 775}
   m_Name: Closed sliding door
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &771
 Transform:
@@ -13450,6 +13649,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a439853a6e9244afb5bfbb82780c7790, type: 2}
 --- !u!65 &774
@@ -13559,6 +13760,7 @@ GameObject:
   - component: {fileID: 785}
   m_Name: Door window insert
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &781
 Transform:
@@ -13580,8 +13782,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!114 &785
 MonoBehaviour:
   m_GameObject: {fileID: 780}
@@ -13684,6 +13888,7 @@ GameObject:
   - component: {fileID: 795}
   m_Name: Closed sliding door
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &791
 Transform:
@@ -13705,6 +13910,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a439853a6e9244afb5bfbb82780c7790, type: 2}
 --- !u!65 &794
@@ -13814,6 +14021,7 @@ GameObject:
   - component: {fileID: 805}
   m_Name: Door window insert
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &801
 Transform:
@@ -13835,8 +14043,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!114 &805
 MonoBehaviour:
   m_GameObject: {fileID: 800}
@@ -13939,6 +14149,7 @@ GameObject:
   - component: {fileID: 815}
   m_Name: End skin
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &811
 Transform:
@@ -13960,6 +14171,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &814
@@ -14069,6 +14282,7 @@ GameObject:
   - component: {fileID: 825}
   m_Name: End blue stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &821
 Transform:
@@ -14090,6 +14304,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &825
@@ -14193,6 +14409,7 @@ GameObject:
   - component: {fileID: 835}
   m_Name: End window band
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &831
 Transform:
@@ -14214,8 +14431,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!114 &835
 MonoBehaviour:
   m_GameObject: {fileID: 830}
@@ -14318,6 +14537,7 @@ GameObject:
   - component: {fileID: 845}
   m_Name: End skin
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &841
 Transform:
@@ -14339,6 +14559,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &844
@@ -14448,6 +14670,7 @@ GameObject:
   - component: {fileID: 855}
   m_Name: End blue stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &851
 Transform:
@@ -14469,6 +14692,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!114 &855
@@ -14572,6 +14797,7 @@ GameObject:
   - component: {fileID: 865}
   m_Name: End window band
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &861
 Transform:
@@ -14593,8 +14819,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: aaffc831ec1445188519497e9eab5004, type: 2}
 --- !u!114 &865
 MonoBehaviour:
   m_GameObject: {fileID: 860}

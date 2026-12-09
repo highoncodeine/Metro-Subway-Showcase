@@ -28,6 +28,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Rounded concrete surround
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -49,6 +50,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a510aff4c5935cf6acb1272c3052a08e, type: 2}
 --- !u!114 &115

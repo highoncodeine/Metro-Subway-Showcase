@@ -38,6 +38,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Recess backing
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -59,6 +60,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: cbb29cfd5e7843fa87025eaa454e9e7f, type: 2}
 --- !u!114 &115
@@ -162,6 +165,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Frame top
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -183,6 +187,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &125
@@ -286,6 +292,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Frame bottom
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -307,6 +314,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &135
@@ -410,6 +419,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Frame left
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -431,6 +441,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &145
@@ -534,6 +546,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Frame right
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -555,6 +568,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!114 &155
@@ -658,6 +673,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Louver 1
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -679,6 +695,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &165
@@ -782,6 +800,7 @@ GameObject:
   - component: {fileID: 175}
   m_Name: Louver 2
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &171
 Transform:
@@ -803,6 +822,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &175
@@ -906,6 +927,7 @@ GameObject:
   - component: {fileID: 185}
   m_Name: Louver 3
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &181
 Transform:
@@ -927,6 +949,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &185
@@ -1030,6 +1054,7 @@ GameObject:
   - component: {fileID: 195}
   m_Name: Louver 4
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &191
 Transform:
@@ -1051,6 +1076,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &195
@@ -1154,6 +1181,7 @@ GameObject:
   - component: {fileID: 205}
   m_Name: Louver 5
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &201
 Transform:
@@ -1175,6 +1203,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &205
@@ -1278,6 +1308,7 @@ GameObject:
   - component: {fileID: 215}
   m_Name: Louver 6
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &211
 Transform:
@@ -1299,6 +1330,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!114 &215

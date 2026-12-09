@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Track bed
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -66,6 +67,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: cbb29cfd5e7843fa87025eaa454e9e7f, type: 2}
 --- !u!65 &114
@@ -175,6 +178,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Sleeper 01
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -196,8 +200,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &125
 MonoBehaviour:
   m_GameObject: {fileID: 120}
@@ -299,6 +305,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Sleeper 02
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -320,8 +327,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &135
 MonoBehaviour:
   m_GameObject: {fileID: 130}
@@ -423,6 +432,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Sleeper 03
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -444,8 +454,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &145
 MonoBehaviour:
   m_GameObject: {fileID: 140}
@@ -547,6 +559,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Sleeper 04
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -568,8 +581,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &155
 MonoBehaviour:
   m_GameObject: {fileID: 150}
@@ -671,6 +686,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Sleeper 05
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -692,8 +708,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &165
 MonoBehaviour:
   m_GameObject: {fileID: 160}
@@ -795,6 +813,7 @@ GameObject:
   - component: {fileID: 175}
   m_Name: Sleeper 06
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &171
 Transform:
@@ -816,8 +835,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &175
 MonoBehaviour:
   m_GameObject: {fileID: 170}
@@ -919,6 +940,7 @@ GameObject:
   - component: {fileID: 185}
   m_Name: Sleeper 07
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &181
 Transform:
@@ -940,8 +962,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &185
 MonoBehaviour:
   m_GameObject: {fileID: 180}
@@ -1043,6 +1067,7 @@ GameObject:
   - component: {fileID: 195}
   m_Name: Sleeper 08
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &191
 Transform:
@@ -1064,8 +1089,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &195
 MonoBehaviour:
   m_GameObject: {fileID: 190}
@@ -1167,6 +1194,7 @@ GameObject:
   - component: {fileID: 205}
   m_Name: Sleeper 09
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &201
 Transform:
@@ -1188,8 +1216,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &205
 MonoBehaviour:
   m_GameObject: {fileID: 200}
@@ -1291,6 +1321,7 @@ GameObject:
   - component: {fileID: 215}
   m_Name: Sleeper 10
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &211
 Transform:
@@ -1312,8 +1343,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
+  - {fileID: 2100000, guid: 0370d3f5e665444ba603a1e877751bdc, type: 2}
 --- !u!114 &215
 MonoBehaviour:
   m_GameObject: {fileID: 210}
@@ -1415,6 +1448,7 @@ GameObject:
   - component: {fileID: 225}
   m_Name: Rail 1 foot
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &221
 Transform:
@@ -1436,6 +1470,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &225
@@ -1539,6 +1575,7 @@ GameObject:
   - component: {fileID: 235}
   m_Name: Rail 1 web
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &231
 Transform:
@@ -1560,6 +1597,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &235
@@ -1663,6 +1702,7 @@ GameObject:
   - component: {fileID: 245}
   m_Name: Rail 1 head
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &241
 Transform:
@@ -1684,6 +1724,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &245
@@ -1787,6 +1829,7 @@ GameObject:
   - component: {fileID: 255}
   m_Name: Rail 2 foot
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &251
 Transform:
@@ -1808,6 +1851,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &255
@@ -1911,6 +1956,7 @@ GameObject:
   - component: {fileID: 265}
   m_Name: Rail 2 web
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &261
 Transform:
@@ -1932,6 +1978,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &265
@@ -2035,6 +2083,7 @@ GameObject:
   - component: {fileID: 275}
   m_Name: Rail 2 head
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &271
 Transform:
@@ -2056,6 +2105,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: f110737f677346919070d8dac2dde122, type: 2}
 --- !u!114 &275

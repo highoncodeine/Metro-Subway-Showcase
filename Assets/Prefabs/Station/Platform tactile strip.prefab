@@ -29,6 +29,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Yellow tactile surface
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -50,6 +51,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 8b00b3766d5142699bbd7ec2f6fa3a30, type: 2}
 --- !u!114 &115
@@ -153,6 +156,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Raised tactile studs
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -174,6 +178,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 52e361140e9d42faa5e28178a2333518, type: 2}
 --- !u!114 &125

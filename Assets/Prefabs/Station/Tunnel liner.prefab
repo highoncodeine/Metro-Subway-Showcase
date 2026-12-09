@@ -28,6 +28,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Curved tunnel lining
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -49,6 +50,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: d80dc2a94e8e47f0bd9d5aa620e9c640, type: 2}
 --- !u!114 &115

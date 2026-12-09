@@ -63,6 +63,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Cab floor
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -84,6 +85,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 36a23f364ed24b14a35c4e43d9f7d758, type: 2}
 --- !u!65 &114
@@ -194,6 +197,7 @@ GameObject:
   - component: {fileID: 125}
   m_Name: Lower nose
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &121
 Transform:
@@ -215,6 +219,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &124
@@ -325,6 +331,7 @@ GameObject:
   - component: {fileID: 135}
   m_Name: Blue nose band
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &131
 Transform:
@@ -346,6 +353,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &134
@@ -456,6 +465,7 @@ GameObject:
   - component: {fileID: 145}
   m_Name: Front skirt
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &141
 Transform:
@@ -477,6 +487,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &144
@@ -587,6 +599,7 @@ GameObject:
   - component: {fileID: 155}
   m_Name: Cab roof
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &151
 Transform:
@@ -608,6 +621,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &154
@@ -718,6 +733,7 @@ GameObject:
   - component: {fileID: 165}
   m_Name: Windscreen brow
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &161
 Transform:
@@ -739,6 +755,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &164
@@ -849,6 +867,7 @@ GameObject:
   - component: {fileID: 175}
   m_Name: Raked windscreen pillar
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &171
 Transform:
@@ -870,6 +889,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &174
@@ -980,6 +1001,7 @@ GameObject:
   - component: {fileID: 185}
   m_Name: Raked windscreen pillar
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &181
 Transform:
@@ -1001,6 +1023,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &184
@@ -1111,6 +1135,7 @@ GameObject:
   - component: {fileID: 195}
   m_Name: Raked windscreen pillar
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &191
 Transform:
@@ -1132,6 +1157,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &194
@@ -1242,6 +1269,7 @@ GameObject:
   - component: {fileID: 205}
   m_Name: Cab side sill
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &201
 Transform:
@@ -1263,6 +1291,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &204
@@ -1373,6 +1403,7 @@ GameObject:
   - component: {fileID: 215}
   m_Name: Blue cab stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &211
 Transform:
@@ -1394,6 +1425,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &214
@@ -1504,6 +1537,7 @@ GameObject:
   - component: {fileID: 225}
   m_Name: Side window header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &221
 Transform:
@@ -1525,6 +1559,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &224
@@ -1635,6 +1671,7 @@ GameObject:
   - component: {fileID: 235}
   m_Name: Rear window pillar
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &231
 Transform:
@@ -1656,6 +1693,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &234
@@ -1766,6 +1805,7 @@ GameObject:
   - component: {fileID: 245}
   m_Name: Headlamp bezel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &241
 Transform:
@@ -1787,6 +1827,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &244
@@ -1897,6 +1939,7 @@ GameObject:
   - component: {fileID: 255}
   m_Name: Headlamp lens
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &251
 Transform:
@@ -1918,6 +1961,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 221b6ff314734e9dbb5246ac9aa0f330, type: 2}
 --- !u!65 &254
@@ -2028,6 +2073,7 @@ GameObject:
   - component: {fileID: 265}
   m_Name: Cab side sill
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &261
 Transform:
@@ -2049,6 +2095,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &264
@@ -2159,6 +2207,7 @@ GameObject:
   - component: {fileID: 275}
   m_Name: Blue cab stripe
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &271
 Transform:
@@ -2180,6 +2229,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &274
@@ -2290,6 +2341,7 @@ GameObject:
   - component: {fileID: 285}
   m_Name: Side window header
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &281
 Transform:
@@ -2311,6 +2363,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: a24fae7959074e89965d8935d0602463, type: 2}
 --- !u!65 &284
@@ -2421,6 +2475,7 @@ GameObject:
   - component: {fileID: 295}
   m_Name: Rear window pillar
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &291
 Transform:
@@ -2442,6 +2497,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &294
@@ -2552,6 +2609,7 @@ GameObject:
   - component: {fileID: 305}
   m_Name: Headlamp bezel
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &301
 Transform:
@@ -2573,6 +2631,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &304
@@ -2683,6 +2743,7 @@ GameObject:
   - component: {fileID: 315}
   m_Name: Headlamp lens
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &311
 Transform:
@@ -2704,6 +2765,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 221b6ff314734e9dbb5246ac9aa0f330, type: 2}
 --- !u!65 &314
@@ -2814,6 +2877,7 @@ GameObject:
   - component: {fileID: 325}
   m_Name: Driver seat pedestal
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &321
 Transform:
@@ -2835,6 +2899,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!65 &324
@@ -2945,6 +3011,7 @@ GameObject:
   - component: {fileID: 335}
   m_Name: Driver seat cushion
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &331
 Transform:
@@ -2966,8 +3033,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
+  - {fileID: 2100000, guid: ea6ccef03cec45c2b2a148a11bc09ba0, type: 2}
 --- !u!65 &334
 BoxCollider:
   m_GameObject: {fileID: 330}
@@ -3076,6 +3145,7 @@ GameObject:
   - component: {fileID: 345}
   m_Name: Driver seat back
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &341
 Transform:
@@ -3097,8 +3167,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
+  - {fileID: 2100000, guid: ea6ccef03cec45c2b2a148a11bc09ba0, type: 2}
 --- !u!65 &344
 BoxCollider:
   m_GameObject: {fileID: 340}
@@ -3207,6 +3279,7 @@ GameObject:
   - component: {fileID: 355}
   m_Name: Seat armrest
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &351
 Transform:
@@ -3228,6 +3301,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &354
@@ -3338,6 +3413,7 @@ GameObject:
   - component: {fileID: 365}
   m_Name: Seat armrest
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &361
 Transform:
@@ -3359,6 +3435,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &364
@@ -3469,6 +3547,7 @@ GameObject:
   - component: {fileID: 375}
   m_Name: Console pedestal
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &371
 Transform:
@@ -3490,6 +3569,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: b2ebfa25f71c4c059cc1e8b22211cb21, type: 2}
 --- !u!65 &374
@@ -3600,6 +3681,7 @@ GameObject:
   - component: {fileID: 385}
   m_Name: Instrument desk
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &381
 Transform:
@@ -3621,6 +3703,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &384
@@ -3731,6 +3815,7 @@ GameObject:
   - component: {fileID: 395}
   m_Name: Instrument display
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &391
 Transform:
@@ -3752,6 +3837,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &394
@@ -3862,6 +3949,7 @@ GameObject:
   - component: {fileID: 405}
   m_Name: Instrument display
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &401
 Transform:
@@ -3883,6 +3971,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 37fab949ce9c5c3d839bf4107f66d78a, type: 2}
 --- !u!65 &404
@@ -3993,6 +4083,7 @@ GameObject:
   - component: {fileID: 415}
   m_Name: Control key
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &411
 Transform:
@@ -4014,6 +4105,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 221b6ff314734e9dbb5246ac9aa0f330, type: 2}
 --- !u!65 &414
@@ -4124,6 +4217,7 @@ GameObject:
   - component: {fileID: 425}
   m_Name: Control key
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &421
 Transform:
@@ -4145,6 +4239,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!65 &424
@@ -4255,6 +4351,7 @@ GameObject:
   - component: {fileID: 435}
   m_Name: Control key
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &431
 Transform:
@@ -4276,6 +4373,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!65 &434
@@ -4386,6 +4485,7 @@ GameObject:
   - component: {fileID: 445}
   m_Name: Control key
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &441
 Transform:
@@ -4407,6 +4507,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 2e82f3208d70523b862b1f8eecbf823b, type: 2}
 --- !u!65 &444
@@ -4517,6 +4619,7 @@ GameObject:
   - component: {fileID: 455}
   m_Name: Traction lever
   m_TagString: Untagged
+  m_StaticEditorFlags: 16
   m_IsActive: 1
 --- !u!4 &451
 Transform:
@@ -4538,6 +4641,8 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
   - {fileID: 2100000, guid: 32cddfb145e25774a4f16d379e360ec3, type: 2}
 --- !u!65 &454

@@ -29,6 +29,7 @@ GameObject:
   - component: {fileID: 115}
   m_Name: Concrete soffit
   m_TagString: Untagged
+  m_StaticEditorFlags: 17
   m_IsActive: 1
 --- !u!4 &111
 Transform:
@@ -50,8 +51,10 @@ MeshRenderer:
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_RenderingLayerMask: 1
+  m_ReflectionProbeUsage: 1
+  m_LightProbeUsage: 1
   m_Materials:
-  - {fileID: 2100000, guid: a510aff4c5935cf6acb1272c3052a08e, type: 2}
+  - {fileID: 2100000, guid: 3fe318580dd54c03b8a490a3ef21645d, type: 2}
 --- !u!65 &114
 BoxCollider:
   m_GameObject: {fileID: 110}
